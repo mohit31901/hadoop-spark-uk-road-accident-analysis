@@ -125,6 +125,8 @@ pyspark/accident_analysis.py
 
 ### 🔹 YARN Resource Manager UI
 ![YARN UI 1](screenshots/ui_spark_and_yarn/yarn_ui1.png)
+
+### Hadoop Cluster and Nodes
 ![YARN UI 2](screenshots/ui_spark_and_yarn/yarn_ui2.png)
 
 ### 🔹 Spark UI (Job Execution Details)
@@ -158,5 +160,12 @@ screenshots/    → UI proof
 * Integrate Hive for SQL-based analysis
 * Use Spark MLlib for predictive modeling
 * Real-time streaming with Spark Streaming
+
+---
+
+## 👨‍💻 Author
+Mohit Agrawal
+Divyaksh Chachan
+B.Tech AI | SVNIT Surat
 
 ---
