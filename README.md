@@ -121,15 +121,14 @@ pyspark/accident_analysis.py
 
 ---
 
-## 📸 Screenshots
+## 📸 Project Demo
 
-### YARN Resource Manager UI
+### 🔹 YARN Resource Manager UI
+![YARN UI 1](screenshots/ui_spark_and_yarn/yarn_ui1.png)
+![YARN UI 2](screenshots/ui_spark_and_yarn/yarn_ui2.png)
 
-(Add image here)
-
-### HDFS File Storage
-
-(Add image here)
+### 🔹 Spark UI (Job Execution Details)
+![Spark UI](screenshots/ui_spark_and_yarn/spark_ui.png)
 
 ---
 
@@ -162,12 +161,5 @@ docs/           → Setup documentation
 * Integrate Hive for SQL-based analysis
 * Use Spark MLlib for predictive modeling
 * Real-time streaming with Spark Streaming
-
----
-
-## 👨‍💻 Author
-
-Mohit Agrawal
-B.Tech AI | SVNIT Surat
 
 ---
