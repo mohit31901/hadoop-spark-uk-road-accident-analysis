@@ -135,12 +135,9 @@ pyspark/accident_analysis.py
 ## 📁 Repository Structure
 
 ```
-configs/        → Hadoop configuration files  
-scripts/        → Cluster setup & management scripts  
-pyspark/        → Data analysis scripts  
-data/           → Sample dataset  
-screenshots/    → UI proof  
-docs/           → Setup documentation  
+configs/        → Hadoop configuration files   
+pyspark/        → Data analysis scripts   
+screenshots/    → UI proof    
 ```
 
 ---
