@@ -86,6 +86,7 @@ def main():
             continue
 
         print(f"\n--- Analysis for: {col_name} ---")
+        print("I have added this line here")
         
         unique_count_df = df.groupBy(col_name).count()
         unique_count = unique_count_df.count()
