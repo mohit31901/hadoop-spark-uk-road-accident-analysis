@@ -95,6 +95,7 @@ def main():
         unique_count_df.orderBy(col("count").desc()).show(5, truncate=False)
 
     print("\n--- ✅ Inspection Complete ---")
+    print("successful completion")
     spark.stop()
 
 if __name__ == "__main__":
